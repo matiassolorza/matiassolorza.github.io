@@ -122,7 +122,7 @@ h3 + p + p, h4 + p + p {
       </p>
 
       <p>
-        My research lies at the intersection of macroeconomics, climate economics, and finance. I study how natural disasters, climate risk, and financial frictions affect economic activity, investment, and adaptation. My work combines empirical methods, administrative microdata, and quantitative macroeconomic models.
+        My research lies at the intersection of macroeconomics, climate economics and finance. I study how natural disasters, climate risk and financial frictions affect economic activity, investment and adaptation. My work combines empirical methods, administrative microdata and quantitative macroeconomic models.
       </p>
 
       <p>
